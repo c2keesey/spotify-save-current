@@ -1,0 +1,15 @@
+[project]
+name = "spotify-save-current"
+version = "0.1.0"
+description = "One-key shortcut to save the currently playing Spotify track to your library"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Christopher Keesey" }]
+dependencies = [
+    "spotipy>=2.24.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+spotify-save-current = "save_current:save_current_track"
